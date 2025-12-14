@@ -1,0 +1,51 @@
+[2025-07-19 20:32:49] TCP Server started on port 8080
+
+[2025-07-19 20:32:51] Client connected with 5
+
+[2025-07-19 20:33:01] Received: ADD,101,100.5,150,BUY,LIMIT
+
+
+[2025-07-19 20:34:50] TCP Server started on port 8080
+
+[2025-07-19 20:34:53] Client connected with 5
+
+[2025-07-19 20:34:57] Received: ADD,101,100.5,150,BUY,LIMIT
+
+
+[2025-07-19 20:35:17] TCP Server started on port 8080
+
+[2025-07-19 20:35:19] Client connected with 5
+
+[2025-07-19 20:35:24] Received: ADD,101,100.5,150,BUY,LIMIT
+
+
+[2025-07-19 20:35:57] TCP Server started on port 8080
+
+[2025-07-19 20:35:58] Client connected with 5
+
+[2025-07-19 20:36:03] Received: ADD,101,100.5,150,BUY,LIMIT
+
+
+[2025-07-19 20:36:25] tcp  99 msgADD,101,100.5,150,BUY,LIMIT
+
+
+[2025-07-19 20:36:25] Order ID: 101
+
+[2025-07-19 20:36:25] Added order ID: 101, Side: BUY, Qty: 150, Price: 100.500000
+[2025-07-19 20:36:25] Consumer applied Order ID: 101
+[2025-07-19 20:36:54] All done!
+
+[2025-07-19 20:37:04] TCP Server started on port 8080
+
+[2025-07-19 20:37:10] Client connected with 5
+
+[2025-07-19 20:37:14] Received: ADD,101,100.5,150,BUY,LIMIT
+
+
+[2025-07-19 20:37:33] tcp  99 msgADD,101,100.5,150,BUY,LIMIT
+
+
+[2025-07-19 20:37:55] Order ID: 101
+
+[2025-07-19 20:37:58] Added order ID: 101, Side: BUY, Qty: 150, Price: 100.500000
+[2025-07-19 20:38:06] Consumer applied Order ID: 101

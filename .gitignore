@@ -1,0 +1,40 @@
+# ===== CLion / JetBrains =====
+.idea/
+*.iml
+cmake-build-*/
+
+# ===== C++ Build Artifacts =====
+*.o
+*.obj
+*.a
+*.so
+*.dll
+*.dylib
+*.exe
+
+# ===== CMake =====
+CMakeCache.txt
+CMakeFiles/
+Makefile
+cmake_install.cmake
+
+# ===== Logs =====
+*.log
+logs/
+
+# ===== OS Files =====
+.DS_Store
+Thumbs.db
+
+# ===== Environment / Secrets =====
+.env
+.env.*
+*.pem
+*.key
+
+# ===== Sanitizer / Profiler =====
+*.prof
+asan.log*
+
+core.*
+
